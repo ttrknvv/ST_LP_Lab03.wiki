@@ -1,6 +1,6 @@
 # Лабораторная работа 3
 ## Задание 5 - Составление функциональных тест-кейсов
-| First Header  | Second Header |
+| 1 Тест-кейс |
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
