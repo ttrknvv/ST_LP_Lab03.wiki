@@ -1,3 +1,6 @@
 # Лабораторная работа 3
 ## Составление функциональных тест-кейсов
-> в
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
