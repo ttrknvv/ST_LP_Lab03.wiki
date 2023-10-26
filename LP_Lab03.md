@@ -6,5 +6,5 @@
 | Определение цели процесса | Ввести некорректную дату |
 | Задание для пользователя  | Ввести в поле `Дата с` / `Дата по` некорректные данные  |
 | Инструкции для пользователя | 1. Нажать на свою карточку <br/> 2. Перейти в категорию история операций <br/> 3. Ввести некорректные данные в поле |
-| Проведение тестирования | ![image](https://github.com/ttrknvv/ST_LP_Lab03/assets/95105913/7cf761a3-5296-4381-ad20-236d3305a802) <br/> ![image](https://github.com/ttrknvv/ST_LP_Lab03/assets/95105913/c4ac9aac-f95d-4b11-ac75-d4949649b218) <br/> ![image](https://github.com/ttrknvv/ST_LP_Lab03/assets/95105913/b937017a-f1ab-4f99-ae2d-140a0c85e033) <br/> ![image](https://github.com/ttrknvv/ST_LP_Lab03/assets/95105913/9741873e-4eef-4f3b-a52d-1ded12593e98)
-|
+| Проведение тестирования | ![image](https://github.com/ttrknvv/ST_LP_Lab03/assets/95105913/7cf761a3-5296-4381-ad20-236d3305a802) <br/> ![image](https://github.com/ttrknvv/ST_LP_Lab03/assets/95105913/c4ac9aac-f95d-4b11-ac75-d4949649b218) <br/> ![image](https://github.com/ttrknvv/ST_LP_Lab03/assets/95105913/b937017a-f1ab-4f99-ae2d-140a0c85e033) <br/> ![image](https://github.com/ttrknvv/ST_LP_Lab03/assets/95105913/9741873e-4eef-4f3b-a52d-1ded12593e98) |
+| Анализ полученных данных | в |
